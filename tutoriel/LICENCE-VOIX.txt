@@ -1,0 +1,1 @@
+Voix de synthèse : Piper, voix fr_FR-siwis-medium, licence CC BY 4.0 (corpus SIWIS). Usage commercial permis en citant la source.
