@@ -1,0 +1,31 @@
+1
+00:00:00,400 --> 00:00:02,464
+Votre vélo est en panne, et vous n'avez
+
+2
+00:00:02,464 --> 00:00:04,475
+pas le temps de l'emmener à l'atelier.
+
+3
+00:00:05,360 --> 00:00:06,712
+Choisissez une heure,
+
+4
+00:00:06,712 --> 00:00:08,193
+depuis votre téléphone.
+
+5
+00:00:09,080 --> 00:00:10,236
+Le réparateur vient
+
+6
+00:00:10,236 --> 00:00:11,878
+chez vous, avec les pièces.
+
+7
+00:00:12,760 --> 00:00:14,112
+Et vous connaissez le prix
+
+8
+00:00:14,112 --> 00:00:15,152
+avant la réparation.
