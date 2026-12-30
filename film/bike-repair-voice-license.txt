@@ -1,0 +1,1 @@
+Synthetic voice: Piper, en_US-ljspeech-medium, public domain (LJ Speech corpus). Commercial use allowed.
